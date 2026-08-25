@@ -6,6 +6,7 @@ use leptos_router::{
 };
 
 use crate::components::project_card::ProjectCard;
+use crate::components::navbar::Navbar;
 use crate::models::project::Project;
 
 pub fn shell(options: LeptosOptions) -> impl IntoView {
@@ -69,8 +70,16 @@ fn HomePage() -> impl IntoView {
         link: Some("https://github.com/amuribe/AMUvie"),
     };
 
+    let links: &'static [(&'static str, &'static str)] = &[
+        ("About", "#about"),
+        ("Projects", "#projects"),
+        ("Contact", "#contact")
+        ];
+
     view! {
         <main class="page-container">
+            <Navbar 
+                links = links />
             <section class="hero">
                 <div class="hero-content">
                     <div class="hero-heading">
