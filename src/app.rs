@@ -5,8 +5,8 @@ use leptos_router::{
     StaticSegment,
 };
 
-use crate::components::project_card::ProjectCard;
 use crate::components::navbar::Navbar;
+use crate::components::project_card::ProjectCard;
 use crate::models::project::Project;
 
 pub fn shell(options: LeptosOptions) -> impl IntoView {
@@ -73,12 +73,12 @@ fn HomePage() -> impl IntoView {
     let links: &'static [(&'static str, &'static str)] = &[
         ("About", "#about"),
         ("Projects", "#projects"),
-        ("Contact", "#contact")
-        ];
+        ("Contact", "#contact"),
+    ];
 
     view! {
         <main class="page-container">
-            <Navbar 
+            <Navbar
                 links = links />
             <section class="hero">
                 <div class="hero-content">
