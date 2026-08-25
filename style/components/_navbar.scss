@@ -1,0 +1,30 @@
+.navbar {
+    width: 100%;
+}
+
+.navbar-list {
+    display: flex;
+    align-items: center;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.navbar-list a {
+    text-decoration: none;
+}
+
+.navbar-list li {
+    list-style: none;
+}
+
+.navbar-logo {
+    margin-right: auto;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 24px;
+}
